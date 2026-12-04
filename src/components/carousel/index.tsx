@@ -18,80 +18,68 @@ const photos: Photo[] = [
   {
     src: '/galerie/salle.jpeg',
     alt: 'Salle du restaurant Treignac Plage au bord du lac',
-    width: 2016,
-    height: 1512
+    width: 1008,
+    height: 756
   },
   {
     src: '/galerie/terrasse.jpg',
     alt: 'Terrasse du restaurant Treignac Plage au bord du lac',
-    width: 2048,
-    height: 1536
+    width: 1024,
+    height: 768
   },
   {
     src: '/galerie/plat_9.jpeg',
     alt: 'Assiette servie au restaurant Treignac Plage',
-    width: 1008,
-    height: 1344
+    width: 1512,
+    height: 1314
   },
   {
     src: '/galerie/plat_10.jpeg',
     alt: 'Assiette servie au restaurant Treignac Plage',
     width: 1008,
-    height: 1344
+    height: 1148
   },
   {
     src: '/galerie/plat_1.jpg',
     alt: 'Assiette servie au restaurant Treignac Plage',
     width: 803,
-    height: 1024
+    height: 841
   },
   {
     src: '/galerie/plat_2.jpg',
     alt: 'Plat du restaurant Treignac Plage',
     width: 768,
-    height: 1024
+    height: 747
   },
   {
     src: '/galerie/plat_3.jpg',
     alt: 'Plat estival servi à Treignac Plage',
     width: 768,
-    height: 1024
-  },
-  {
-    src: '/galerie/plat_4.jpg',
-    alt: 'Plat estival servi à Treignac Plage',
-    width: 768,
-    height: 1024
+    height: 720
   },
   {
     src: '/galerie/plat_5.jpg',
     alt: 'Plat estival servi à Treignac Plage',
-    width: 768,
-    height: 1024
+    width: 1008,
+    height: 975
   },
   {
     src: '/galerie/plat_6.jpg',
     alt: 'Plat estival servi à Treignac Plage',
-    width: 768,
-    height: 1024
+    width: 1008,
+    height: 965
   },
   {
     src: '/galerie/plat_7.jpg',
     alt: 'Plat estival servi à Treignac Plage',
-    width: 768,
-    height: 1024
+    width: 961,
+    height: 944
   },
   {
     src: '/galerie/plat_8.jpg',
     alt: 'Plat estival servi à Treignac Plage',
-    width: 768,
-    height: 1024
-  },
-  {
-    src: '/galerie/cuisine.jpg',
-    alt: 'Cuisine du restaurant Treignac Plage',
-    width: 768,
-    height: 1024
+    width: 975,
+    height: 959
   }
 ]
 
