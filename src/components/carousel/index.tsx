@@ -28,6 +28,18 @@ const photos: Photo[] = [
     height: 1536
   },
   {
+    src: '/galerie/plat_9.jpeg',
+    alt: 'Assiette servie au restaurant Treignac Plage',
+    width: 1008,
+    height: 1344
+  },
+  {
+    src: '/galerie/plat_10.jpeg',
+    alt: 'Assiette servie au restaurant Treignac Plage',
+    width: 1008,
+    height: 1344
+  },
+  {
     src: '/galerie/plat_1.jpg',
     alt: 'Assiette servie au restaurant Treignac Plage',
     width: 803,

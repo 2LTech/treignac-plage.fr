@@ -73,7 +73,7 @@ const menus: Menu[] = [
   {
     key: 'vin',
     logo: 'wine.svg',
-    file: '/menu/Treignac Plage_Restaurant_Carte des Vins.pdf',
+    file: '/menu/1204_carte_vins.jpeg',
     label: 'Carte Des Vins'
   }
 ]
