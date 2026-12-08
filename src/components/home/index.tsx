@@ -60,16 +60,16 @@ const menus: Menu[] = [
     file: '/menu/2026_nouvel_an.jpg',
     label: 'Réveillon du Nouvel An'
   },
-  // {
-  //   key: 'samedi',
-  //   logo: 'hat.svg',
-  //   file: '/menu/1114_menu_samedi.jpg',
-  //   label: 'Menus du Samedi Midi',
-  //   extra: {
-  //     label: 'Menu',
-  //     file: '/menu/1114_menu_samedi_menu.jpg'
-  //   }
-  // },
+  {
+    key: 'samedi',
+    logo: 'hat.svg',
+    file: '/menu/1212_menu_samedi.jpg',
+    label: 'Menu du Samedi Midi'
+    // extra: {
+    //   label: 'Menu',
+    //   file: '/menu/1114_menu_samedi_menu.jpg'
+    // }
+  },
   {
     key: 'vin',
     logo: 'wine.svg',
