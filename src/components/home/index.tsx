@@ -64,7 +64,7 @@ const menus: Menu[] = [
     key: 'samedi',
     logo: 'hat.svg',
     file: '/menu/1212_menu_samedi.jpg',
-    label: 'Menu du Samedi Midi'
+    label: 'Menu du Samedi Soir'
     // extra: {
     //   label: 'Menu',
     //   file: '/menu/1114_menu_samedi_menu.jpg'
